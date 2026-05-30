@@ -1,0 +1,48 @@
+.slider_container {
+    position: relative;
+    max-width: 900px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slider_images {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.slider_images img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: cover;
+    height: 300px;
+}
+
+.slider_prev,
+.slider_next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.slider_prev:hover,
+.slider_next:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.slider_prev {
+    left: 10px;
+}
+
+.slider_next {
+    right: 10px;
+}
